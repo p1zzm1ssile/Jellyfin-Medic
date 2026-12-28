@@ -36,7 +36,7 @@
 - [ ] Tried it on a running Jellyfin server
 - [ ] Not applicable, and I say why below
 
-Server tested against: <!-- e.g. Jellyfin 12.2.0 in Docker -->
+Server tested against: <!-- e.g. Jellyfin 12.4.0 in Docker -->
 
 ## Checklist
 

@@ -19,8 +19,8 @@ ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 # A run given its own WORK keeps its logs there too, so it doesn't delete or overwrite another run's.
 if [ -n "${WORK:-}" ]; then LOGS="${LOGS:-$WORK/logs}"; else LOGS="${LOGS:-$ROOT/tests/e2e/.logs}"; fi
 WORK="${WORK:-$ROOT/tests/e2e/.work}"
-# A fixed image (Jellyfin 12.2.0), so a run only changes when the code or this line does.
-IMAGE="${JELLYFIN_IMAGE:-jellyfin/jellyfin:12.2@sha256:357724bf0ae27a672c7cbaa899db2d9abeb13dbd8657ccce750258a4c059d037}"
+# A fixed image (Jellyfin 12.4.0), so a run only changes when the code or this line does.
+IMAGE="${JELLYFIN_IMAGE:-jellyfin/jellyfin:12.4@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771}"
 NAME="${E2E_NAME:-medic-e2e}"
 PORT="${PORT:-8096}"
 
